@@ -1,0 +1,47 @@
+[
+  {"category":"Kitaplar & Framework'ler","items":[
+    {"title":"Pirate Metrics (AARRR)","author":"Dave McClure","desc":"Startup büyümesini 5 aşamada ölçen framework: Acquisition, Activation, Retention, Referral, Revenue.","url":"https://www.slideshare.net/dmc500hats/startup-metrics-for-pirates-long-version","ref":"B1, B8"},
+    {"title":"Building a StoryBrand","author":"Donald Miller","desc":"Müşteriyi kahraman, markayı rehber olarak konumlandıran mesajlaşma framework'ü.","url":"https://storybrand.com/","ref":"B4, B9"},
+    {"title":"Obviously Awesome — Positioning","author":"April Dunford","desc":"B2B teknoloji ürünleri için positioning metodolojisi. Competitive alternatives, unique attributes, value, target customer, market category.","url":"https://www.aprildunford.com/obviously-awesome","ref":"B4"},
+    {"title":"Start With Why — Golden Circle","author":"Simon Sinek","desc":"Why → How → What framework'ü. Marka purpose ve iç motivasyon için temel referans.","url":"https://simonsinek.com/books/start-with-why/","ref":"B4, B9"},
+    {"title":"Competitive Strategy — Porter 5 Forces","author":"Michael Porter","desc":"Sektör rekabetini 5 güçle analiz eden stratejik framework: Rakipler, yeni girenler, ikameler, alıcı gücü, tedarikçi gücü.","url":"https://hbr.org/1979/03/how-competitive-forces-shape-strategy","ref":"B2"},
+    {"title":"$100M Offers","author":"Alex Hormozi","desc":"Grand Slam Offer framework'ü. Reddedilemez teklif tasarımı: Dream outcome, perceived likelihood, time delay, effort & sacrifice.","url":"https://www.acquisition.com/offers","ref":"B5"},
+    {"title":"Crossing the Chasm — Beachhead Strategy","author":"Geoffrey Moore","desc":"Teknoloji ürünlerinin mainstream pazara geçiş stratejisi. Beachhead segment seçimi ve bowling pin stratejisi.","url":"https://www.harpercollins.com/products/crossing-the-chasm-geoffrey-a-moore","ref":"B6"},
+    {"title":"Hooked — Habit-Forming Products","author":"Nir Eyal","desc":"Trigger → Action → Variable Reward → Investment döngüsü. Ürün bağımlılığı ve retention framework'ü.","url":"https://www.nirandfar.com/hooked/","ref":"B8"},
+    {"title":"Measure What Matters — OKR","author":"John Doerr","desc":"Objectives and Key Results framework'ü. Google, Intel ve yüzlerce şirketin hedef belirleme sistemi.","url":"https://www.whatmatters.com/","ref":"B10, B14"},
+    {"title":"Lean Startup","author":"Eric Ries","desc":"Build-Measure-Learn döngüsü. MVP, validated learning ve pivot kavramlarının kaynağı.","url":"https://theleanstartup.com/","ref":"B5, B15"},
+    {"title":"RAPID Decision Framework","author":"Bain & Company","desc":"Recommend, Agree, Perform, Input, Decide rolleri ile organizasyonel karar alma framework'ü.","url":"https://www.bain.com/insights/rapid-tool-to-clarify-decision-accountability/","ref":"B10, B14"}
+  ]},
+  {"category":"Metodolojiler & Modeller","items":[
+    {"title":"PESTLE Analysis","author":"—","desc":"Politik, Ekonomik, Sosyal, Teknolojik, Yasal, Çevresel faktörlerin makro analizi.","url":"https://www.cipd.org/en/knowledge/factsheets/pestle-analysis-factsheet/","ref":"B2"},
+    {"title":"SWOT / TOWS Matrix","author":"—","desc":"Strengths, Weaknesses, Opportunities, Threats analizi. TOWS ise SWOT sonuçlarından strateji türetme.","url":"https://www.mindtools.com/amtbj63/swot-analysis","ref":"B2"},
+    {"title":"Sean Ellis Test — PMF Survey","author":"Sean Ellis","desc":"'Bu ürün olmasaydı ne hissederdiniz?' sorusu. %40+ 'çok üzülürdüm' = Product-Market Fit sinyali.","url":"https://www.startup-marketing.com/the-startup-pyramid/","ref":"B5, B15"},
+    {"title":"Van Westendorp Price Sensitivity","author":"Peter Van Westendorp","desc":"4 fiyat sorusuyla optimal fiyat aralığı belirleme. Too cheap, cheap, expensive, too expensive.","url":"https://en.wikipedia.org/wiki/Van_Westendorp%27s_price_sensitivity_meter","ref":"B5, B15"},
+    {"title":"ICE Scoring","author":"Sean Ellis","desc":"Impact × Confidence × Ease. Growth deneylerini önceliklendirme framework'ü. 1-10 arası puanla.","url":"https://www.growthhackers.com/","ref":"B8, B10"},
+    {"title":"Growth Loops","author":"Reforge","desc":"Input → Output → Reinvest döngüsü. Viral, content, paid, sales growth loop modelleri.","url":"https://www.reforge.com/blog/growth-loops","ref":"B8, B15"},
+    {"title":"Pillar-Cluster Content Model","author":"HubSpot","desc":"1 pillar page + çoklu cluster blog yazıları ile SEO topic authority inşası.","url":"https://blog.hubspot.com/marketing/topic-clusters-seo","ref":"B7, B9"},
+    {"title":"SPICED Sales Methodology","author":"Winning by Design","desc":"Situation, Pain, Impact, Critical Event, Decision. B2B SaaS satış ve qualification framework'ü.","url":"https://www.winningbydesign.com/","ref":"B6, B15"},
+    {"title":"North Star Metric","author":"—","desc":"Tüm ekibin odaklandığı tek büyüme metriği. Spotify: Time spent listening. Airbnb: Nights booked.","url":"https://amplitude.com/blog/north-star-metric","ref":"B10"},
+    {"title":"Jobs To Be Done (JTBD)","author":"Clayton Christensen","desc":"Müşteriler ürün satın almaz, iş yapmak için kiralar. Fonksiyonel, sosyal ve duygusal job'lar.","url":"https://hbr.org/2016/09/know-your-customers-jobs-to-be-done","ref":"B3, B5"},
+    {"title":"Brand Archetypes","author":"Carl Jung / Margaret Mark","desc":"12 arketip modeli: Sage, Hero, Creator, Rebel, Magician, Everyman, Explorer, Caregiver, Jester, Lover, Ruler, Innocent.","url":"https://www.brandingmag.com/brand-archetypes/","ref":"B4"}
+  ]},
+  {"category":"Araçlar & Platformlar","items":[
+    {"title":"Google Analytics 4 (GA4)","author":"Google","desc":"Web ve uygulama analitiği. Event-based tracking, conversion ölçümü, audience insights.","url":"https://analytics.google.com/","ref":"B10, B15"},
+    {"title":"HubSpot CRM","author":"HubSpot","desc":"Ücretsiz CRM + marketing automation + sales pipeline. Startup'lar için ideal başlangıç aracı.","url":"https://www.hubspot.com/products/crm","ref":"B7, B11"},
+    {"title":"Semrush / Ahrefs","author":"—","desc":"SEO araştırma, keyword analizi, backlink monitoring, rakip analizi platformları.","url":"https://www.semrush.com/","ref":"B7"},
+    {"title":"The Trade Desk","author":"—","desc":"Programmatic CTV/OTT reklam buying platformu. Cross-device targeting ve real-time bidding.","url":"https://www.thetradedesk.com/","ref":"B7.10"},
+    {"title":"Spotify Ad Studio","author":"Spotify","desc":"Self-serve programmatic audio reklam platformu. $250 minimum bütçe ile başlanabilir.","url":"https://ads.spotify.com/","ref":"B7.10"},
+    {"title":"Lob — Direct Mail API","author":"Lob","desc":"API-driven direct mail automation. CRM entegrasyonu, address verification, tracking.","url":"https://www.lob.com/","ref":"B7.10"},
+    {"title":"Sendoso — B2B Gifting","author":"Sendoso","desc":"B2B gifting ve direct mail platformu. ABM entegrasyonu, Salesforce native.","url":"https://www.sendoso.com/","ref":"B7.10"},
+    {"title":"Chartable — Podcast Analytics","author":"Chartable","desc":"Podcast keşif, sponsorluk attribution, SmartLinks ile cross-platform tracking.","url":"https://chartable.com/","ref":"B7.10"},
+    {"title":"Vistar Media — DOOH","author":"Vistar Media","desc":"Programmatic DOOH buying platform. Lokasyon bazlı targeting, real-time bidding.","url":"https://www.vistarmedia.com/","ref":"B7.10"}
+  ]},
+  {"category":"Raporlar & Kaynaklar","items":[
+    {"title":"SaaS Benchmarks","author":"OpenView Partners","desc":"SaaS şirketleri için yıllık benchmark raporu. Growth rate, retention, CAC payback verileri.","url":"https://openviewpartners.com/blog/saas-benchmarks/","ref":"B8, B10"},
+    {"title":"State of Marketing","author":"HubSpot","desc":"Yıllık global marketing trendleri raporu. Kanal etkinliği, bütçe dağılımı, teknoloji kullanımı.","url":"https://www.hubspot.com/state-of-marketing","ref":"B7, B11"},
+    {"title":"B2B Content Marketing Report","author":"Content Marketing Institute","desc":"B2B içerik pazarlaması trendleri, bütçeler ve en etkili formatlar.","url":"https://contentmarketinginstitute.com/research/","ref":"B9"},
+    {"title":"Podcast Advertising Revenue Study","author":"IAB / PwC","desc":"Podcast reklam geliri ve büyüme trendleri raporu.","url":"https://www.iab.com/insights/u-s-podcast-advertising-revenue-study/","ref":"B7.10"},
+    {"title":"GDPR Official Text","author":"European Union","desc":"General Data Protection Regulation tam metin. Veri koruma ve marketing compliance için temel referans.","url":"https://gdpr.eu/","ref":"B14, B15"},
+    {"title":"OAAA — OOH Advertising","author":"Out of Home Advertising Association","desc":"Açık hava reklamcılığı sektör verileri, creative best practices ve ölçüm standartları.","url":"https://oaaa.org/","ref":"B7.10"}
+  ]}
+]

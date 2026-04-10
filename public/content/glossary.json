@@ -1,0 +1,366 @@
+{
+  "CAC": {
+    "en": "Customer Acquisition Cost",
+    "tr": "Müşteri edinme başına düşen toplam maliyet. Tüm satış ve pazarlama harcamasını, kazanılan müşteri sayısına bölerek hesaplanır."
+  },
+  "CPA": {
+    "en": "Cost Per Acquisition",
+    "tr": "Bir dönüşüm (satış, kayıt, indirme) başına düşen maliyet. CAC'den farkı: CPA her türlü aksiyonu ölçerken, CAC sadece müşteri edinmeyi ölçer."
+  },
+  "CPI": {
+    "en": "Cost Per Install",
+    "tr": "Bir uygulama indirmesi başına düşen maliyet. Mobil uygulama kampanyalarının temel metriği."
+  },
+  "CPM": {
+    "en": "Cost Per Mille (Thousand Impressions)",
+    "tr": "Bin gösterim başına düşen maliyet. Reklam fiyatlandırmasının temel birimi. Örn: $20 CPM = 1.000 kez gösterildiğinde $20 ödeme."
+  },
+  "CPL": {
+    "en": "Cost Per Lead",
+    "tr": "Bir potansiyel müşteri adayı başına düşen maliyet. Form doldurma, demo talep etme gibi aksiyonlar lead olarak sayılır."
+  },
+  "CPC": {
+    "en": "Cost Per Click",
+    "tr": "Bir tıklama başına düşen maliyet. Google Ads ve Meta Ads'in temel fiyatlandırma modeli."
+  },
+  "CTR": {
+    "en": "Click-Through Rate",
+    "tr": "Tıklama oranı. Reklamı görenlerin yüzde kaçının tıkladığını gösterir. Formül: (Tıklama / Gösterim) × 100."
+  },
+  "CVR": {
+    "en": "Conversion Rate",
+    "tr": "Dönüşüm oranı. Ziyaretçilerin yüzde kaçının istenen aksiyonu aldığını gösterir."
+  },
+  "ROAS": {
+    "en": "Return On Ad Spend",
+    "tr": "Reklam harcaması getirisi. Her 1 TL reklam harcamasının kaç TL gelir ürettiğini gösterir. Formül: Gelir / Reklam Harcaması."
+  },
+  "ROI": {
+    "en": "Return On Investment",
+    "tr": "Yatırım getirisi. Net kâr / Toplam Yatırım × 100. ROAS'tan farkı: tüm maliyetleri (personel, araç, operasyon) dahil eder."
+  },
+  "LTV": {
+    "en": "Lifetime Value",
+    "tr": "Müşteri yaşam boyu değeri. Bir müşterinin şirketle olan ilişkisi boyunca ürettiği toplam gelir."
+  },
+  "CLV": {
+    "en": "Customer Lifetime Value",
+    "tr": "Müşteri yaşam boyu değeri. LTV ile aynı anlama gelir. Formül: Ortalama Sipariş × Satın Alma Sıklığı × Müşteri Ömrü."
+  },
+  "MRR": {
+    "en": "Monthly Recurring Revenue",
+    "tr": "Aylık tekrarlayan gelir. SaaS şirketlerinin temel gelir metriği. Tüm aktif aboneliklerin aylık toplamı."
+  },
+  "ARR": {
+    "en": "Annual Recurring Revenue",
+    "tr": "Yıllık tekrarlayan gelir. MRR × 12. SaaS değerlemesinin temel göstergesi."
+  },
+  "ARPU": {
+    "en": "Average Revenue Per User",
+    "tr": "Kullanıcı başına ortalama gelir. Toplam gelir / Aktif kullanıcı sayısı."
+  },
+  "NRR": {
+    "en": "Net Revenue Retention",
+    "tr": "Net gelir tutma oranı. Mevcut müşterilerin bir yıl sonra ne kadar gelir ürettiğini gösterir. %100+ = büyüme (upsell > churn)."
+  },
+  "GRR": {
+    "en": "Gross Revenue Retention",
+    "tr": "Brüt gelir tutma oranı. Upsell hariç, mevcut müşterilerin ne kadarının kaldığını gösterir. Churn'ün doğrudan ölçüsü."
+  },
+  "AARRR": {
+    "en": "Acquisition, Activation, Retention, Referral, Revenue",
+    "tr": "Dave McClure'un Pirate Metrics framework'ü. Startup büyümesini 5 aşamada ölçer: Edinme → Aktivasyon → Tutma → Tavsiye → Gelir."
+  },
+  "TOFU": {
+    "en": "Top of Funnel",
+    "tr": "Huninin üst kısmı. Farkındalık aşaması — potansiyel müşterinin markayı ilk kez keşfettiği nokta."
+  },
+  "MOFU": {
+    "en": "Middle of Funnel",
+    "tr": "Huninin orta kısmı. Değerlendirme aşaması — potansiyel müşteri çözümleri karşılaştırıyor."
+  },
+  "BOFU": {
+    "en": "Bottom of Funnel",
+    "tr": "Huninin alt kısmı. Karar aşaması — potansiyel müşteri satın almaya hazır."
+  },
+  "MQL": {
+    "en": "Marketing Qualified Lead",
+    "tr": "Pazarlama nitelikli lead. Marketing ekibinin belirlediği kriterlere uyan potansiyel müşteri. Henüz satışa hazır değil ama ilgi göstermiş."
+  },
+  "SQL": {
+    "en": "Sales Qualified Lead",
+    "tr": "Satış nitelikli lead. Satış ekibinin görüşmeye değer bulduğu, bütçesi ve yetkisi olan potansiyel müşteri."
+  },
+  "PQL": {
+    "en": "Product Qualified Lead",
+    "tr": "Ürün nitelikli lead. Ürünü deneyip belirli kullanım eşiğini aşmış kullanıcı. Freemium ve PLG modellerinin temel metriği."
+  },
+  "ICP": {
+    "en": "Ideal Customer Profile",
+    "tr": "İdeal müşteri profili. En yüksek LTV, en düşük churn ve en kolay satış döngüsü sunan müşteri segmentinin detaylı tanımı."
+  },
+  "PMF": {
+    "en": "Product-Market Fit",
+    "tr": "Ürün-pazar uyumu. Ürünün, hedef pazarın gerçek bir ihtiyacını karşıladığının doğrulanmış durumu. Sean Ellis testi: %40+ kullanıcı 'çok üzülürdüm' demeli."
+  },
+  "GTM": {
+    "en": "Go-To-Market",
+    "tr": "Pazara giriş stratejisi. Ürünü hedef müşteriye ulaştırmak için kanal, mesaj, fiyat ve zamanlama planı."
+  },
+  "PLG": {
+    "en": "Product-Led Growth",
+    "tr": "Ürün odaklı büyüme. Kullanıcı edinme, aktivasyon ve genişleme'nin satış ekibi yerine ürünün kendisi tarafından yönlendirildiği model."
+  },
+  "CRO": {
+    "en": "Conversion Rate Optimization",
+    "tr": "Dönüşüm oranı optimizasyonu. A/B test, UX iyileştirme ve mesaj optimizasyonu ile mevcut trafikten daha fazla dönüşüm elde etme süreci."
+  },
+  "SEO": {
+    "en": "Search Engine Optimization",
+    "tr": "Arama motoru optimizasyonu. Web sitesinin Google ve diğer arama motorlarında organik (ücretsiz) olarak üst sıralarda çıkmasını sağlama süreci."
+  },
+  "SEM": {
+    "en": "Search Engine Marketing",
+    "tr": "Arama motoru pazarlaması. SEO (organik) + PPC (ücretli arama reklamları) birlikte. Google'da görünürlük sağlamanın tüm yolları."
+  },
+  "PPC": {
+    "en": "Pay Per Click",
+    "tr": "Tıklama başına ödeme modeli. Reklam sadece tıklandığında ücretlendirilir. Google Ads'in temel modeli."
+  },
+  "SERP": {
+    "en": "Search Engine Results Page",
+    "tr": "Arama motoru sonuç sayfası. Google'da arama yaptığınızda çıkan sayfa. İlk 3 sonuç tıklamaların %60'ını alır."
+  },
+  "DA": {
+    "en": "Domain Authority",
+    "tr": "Alan adı otoritesi. Moz'un geliştirdiği 1-100 arası puan. Sitenizin Google'da ne kadar güçlü olduğunu tahmin eder."
+  },
+  "DR": {
+    "en": "Domain Rating",
+    "tr": "Alan adı puanı. Ahrefs'in versiyonu. Backlink profili gücünü 1-100 arası ölçer."
+  },
+  "CTV": {
+    "en": "Connected TV",
+    "tr": "İnternete bağlı televizyon. Smart TV, Roku, Apple TV, Fire TV gibi cihazlar üzerinden izlenen dijital TV içeriği ve reklamları."
+  },
+  "OTT": {
+    "en": "Over-the-Top",
+    "tr": "Geleneksel kablo/uydu yerine internet üzerinden sunulan video içerik servisleri. Netflix, Hulu, Disney+ gibi platformlar."
+  },
+  "OOH": {
+    "en": "Out-of-Home Advertising",
+    "tr": "Açık hava reklamcılığı. Billboard, otobüs durağı, metro, havalimanı gibi ev dışı fiziksel mekanlardaki tüm reklam formatları."
+  },
+  "DOOH": {
+    "en": "Digital Out-of-Home",
+    "tr": "Dijital açık hava reklamcılığı. Dijital billboard ve ekranlar üzerinden programmatic olarak yönetilen açık hava reklamları."
+  },
+  "DSP": {
+    "en": "Demand-Side Platform",
+    "tr": "Talep tarafı platformu. Reklamverenlerin otomatik olarak reklam alanı satın aldığı platform. Google DV360, The Trade Desk gibi."
+  },
+  "VCR": {
+    "en": "Video Completion Rate",
+    "tr": "Video tamamlama oranı. Video reklamını sonuna kadar izleyenlerin yüzdesi. CTV'de %70+ iyi kabul edilir."
+  },
+  "GRP": {
+    "en": "Gross Rating Point",
+    "tr": "Brüt değerlendirme puanı. Geleneksel TV'de reach × frequency. 100 GRP = hedef kitlenin %100'üne 1 kez ulaşım."
+  },
+  "SaaS": {
+    "en": "Software as a Service",
+    "tr": "Hizmet olarak yazılım. Yazılımın satın alınmak yerine aylık/yıllık abonelikle kullanıldığı model. Salesforce, Slack, Zoom gibi."
+  },
+  "B2B": {
+    "en": "Business-to-Business",
+    "tr": "İşletmeden işletmeye satış modeli. Ürün veya hizmet, bireysel tüketicilere değil şirketlere satılır."
+  },
+  "B2C": {
+    "en": "Business-to-Consumer",
+    "tr": "İşletmeden tüketiciye satış modeli. Ürün veya hizmet doğrudan bireysel kullanıcılara satılır."
+  },
+  "TAM": {
+    "en": "Total Addressable Market",
+    "tr": "Toplam ulaşılabilir pazar. Ürününüzün teorik olarak ulaşabileceği tüm pazarın toplam değeri. En geniş pazar tanımı."
+  },
+  "SAM": {
+    "en": "Serviceable Addressable Market",
+    "tr": "Hizmet verilebilir pazar. TAM içinde, coğrafi ve segment kısıtlamalarınız dahilinde gerçekten hizmet verebileceğiniz pazar dilimi."
+  },
+  "SOM": {
+    "en": "Serviceable Obtainable Market",
+    "tr": "Elde edilebilir pazar. SAM içinde, mevcut kaynaklarınız ve rekabet koşullarında gerçekçi olarak yakalayabileceğiniz pazar payı."
+  },
+  "KPI": {
+    "en": "Key Performance Indicator",
+    "tr": "Temel performans göstergesi. Stratejik hedeflere ne kadar yaklaşıldığını ölçen kritik metrikler."
+  },
+  "OKR": {
+    "en": "Objectives and Key Results",
+    "tr": "Hedefler ve Anahtar Sonuçlar. Google'ın popülerleştirdiği hedef belirleme framework'ü. Objective = nereye gidiyoruz, Key Result = oraya vardığımızı nasıl anlarız."
+  },
+  "MVP": {
+    "en": "Minimum Viable Product",
+    "tr": "Minimum uygulanabilir ürün. Bir hipotezi test etmek için gereken en basit ürün versiyonu. Eric Ries'ın Lean Startup metodolojisinin temel kavramı."
+  },
+  "NPS": {
+    "en": "Net Promoter Score",
+    "tr": "Net tavsiye skoru. Müşterilerin markayı tavsiye etme olasılığını -100 ile +100 arasında ölçer. 'Bizi tavsiye eder misiniz?' sorusuna dayalı."
+  },
+  "CSAT": {
+    "en": "Customer Satisfaction Score",
+    "tr": "Müşteri memnuniyet skoru. Genellikle 1-5 arası ölçeklenen anlık memnuniyet ölçümü. NPS'den farkı: genel tavsiye yerine spesifik deneyimi ölçer."
+  },
+  "ABM": {
+    "en": "Account-Based Marketing",
+    "tr": "Hesap bazlı pazarlama. Geniş kitleye yayın yapmak yerine, yüksek değerli hedef şirketlere kişiselleştirilmiş kampanyalar yürütme stratejisi."
+  },
+  "SDR": {
+    "en": "Sales Development Representative",
+    "tr": "Satış geliştirme temsilcisi. Outbound prospecting yapan, lead'leri qualify eden ve demo/toplantı ayarlayan satış ekibi üyesi."
+  },
+  "BDR": {
+    "en": "Business Development Representative",
+    "tr": "İş geliştirme temsilcisi. SDR ile benzer rol — bazı şirketlerde inbound lead'leri, bazılarında outbound prospecting'i yönetir."
+  },
+  "AE": {
+    "en": "Account Executive",
+    "tr": "Hesap yöneticisi. SDR'ın qualify ettiği lead'lerle görüşen, demo yapan ve anlaşmayı kapatan satış profesyoneli."
+  },
+  "ACV": {
+    "en": "Annual Contract Value",
+    "tr": "Yıllık sözleşme değeri. Bir müşterinin yıllık bazda ödediği toplam tutar. Tek seferlik ücretler dahil edilmez."
+  },
+  "ASP": {
+    "en": "Average Selling Price",
+    "tr": "Ortalama satış fiyatı. Tüm anlaşmaların ortalama değeri. Pipeline ve gelir tahmininde kullanılır."
+  },
+  "CRM": {
+    "en": "Customer Relationship Management",
+    "tr": "Müşteri ilişkileri yönetimi. Müşteri verilerini, iletişim geçmişini ve satış pipeline'ını yöneten sistem. Salesforce, HubSpot gibi."
+  },
+  "CMS": {
+    "en": "Content Management System",
+    "tr": "İçerik yönetim sistemi. Web sitesi içeriğini oluşturmak, düzenlemek ve yayınlamak için kullanılan platform. WordPress, Webflow gibi."
+  },
+  "CDP": {
+    "en": "Customer Data Platform",
+    "tr": "Müşteri veri platformu. Farklı kaynaklardan gelen müşteri verilerini birleştiren, tek bir müşteri profili oluşturan platform. Segment, mParticle gibi."
+  },
+  "API": {
+    "en": "Application Programming Interface",
+    "tr": "Uygulama programlama arayüzü. Farklı yazılımların birbiriyle veri alışverişi yapmasını sağlayan standart iletişim protokolü."
+  },
+  "UTM": {
+    "en": "Urchin Tracking Module",
+    "tr": "URL'lere eklenen takip parametreleri. Google Analytics'te trafik kaynağını, kampanyayı ve içeriği izlemeye yarar. Örn: ?utm_source=linkedin&utm_medium=social"
+  },
+  "URL": {
+    "en": "Uniform Resource Locator",
+    "tr": "Web adresi. İnternetteki herhangi bir kaynağın benzersiz adresi."
+  },
+  "QR": {
+    "en": "Quick Response Code",
+    "tr": "Hızlı yanıt kodu. Telefonla taranarak web sayfası, uygulama veya bilgiye yönlendiren iki boyutlu barkod."
+  },
+  "AR": {
+    "en": "Augmented Reality",
+    "tr": "Artırılmış gerçeklik. Gerçek dünya görüntüsünün üzerine dijital öğeler eklenmesi teknolojisi."
+  },
+  "AI": {
+    "en": "Artificial Intelligence",
+    "tr": "Yapay zeka. Makinelerin insan benzeri öğrenme, karar verme ve problem çözme yeteneklerini simüle etmesi."
+  },
+  "UX": {
+    "en": "User Experience",
+    "tr": "Kullanıcı deneyimi. Bir kullanıcının ürün veya hizmetle etkileşiminin tüm yönleri — kullanılabilirlik, erişilebilirlik, performans, tasarım."
+  },
+  "UI": {
+    "en": "User Interface",
+    "tr": "Kullanıcı arayüzü. Kullanıcının ürünle etkileşim kurduğu görsel tasarım katmanı — butonlar, menüler, formlar, renkler."
+  },
+  "SWOT": {
+    "en": "Strengths, Weaknesses, Opportunities, Threats",
+    "tr": "Güçlü Yönler, Zayıf Yönler, Fırsatlar, Tehditler. Stratejik analiz framework'ü. İç (SW) ve dış (OT) faktörleri değerlendirir."
+  },
+  "PESTLE": {
+    "en": "Political, Economic, Social, Technological, Legal, Environmental",
+    "tr": "Makro çevre analizi framework'ü. Politik, Ekonomik, Sosyal, Teknolojik, Yasal ve Çevresel faktörleri değerlendirir."
+  },
+  "TOWS": {
+    "en": "Threats, Opportunities, Weaknesses, Strengths",
+    "tr": "SWOT'un strateji üretme versiyonu. SWOT analiz eder, TOWS ise analiz sonuçlarından strateji türetir."
+  },
+  "ICE": {
+    "en": "Impact, Confidence, Ease",
+    "tr": "Etki, Güven, Kolaylık. Büyüme deneylerini önceliklendirme framework'ü. Her kriteri 1-10 arası puanla, ortalaması en yüksek deneyle başla."
+  },
+  "ESP": {
+    "en": "Email Service Provider",
+    "tr": "E-posta servis sağlayıcısı. Toplu e-posta gönderimi, otomasyon ve analitik sunan platform. Mailchimp, Klaviyo, SendGrid gibi."
+  },
+  "PURL": {
+    "en": "Personalized URL",
+    "tr": "Kişiselleştirilmiş URL. Her alıcıya özel üretilen web adresi. Direct mail ve e-posta kampanyalarında bireysel takip sağlar."
+  },
+  "DMA": {
+    "en": "Data & Marketing Association",
+    "tr": "Veri ve Pazarlama Derneği. Direct marketing sektörünün en büyük endüstri kuruluşu. Response rate benchmark'ları yayınlar."
+  },
+  "PR": {
+    "en": "Public Relations",
+    "tr": "Halkla ilişkiler. Marka imajını, medya ilişkilerini ve kamuoyu algısını yönetme disiplini."
+  },
+  "SOV": {
+    "en": "Share of Voice",
+    "tr": "Ses payı. Markanızın sektördeki toplam konuşma/görünürlük içindeki yüzdesel payı. Reklam harcaması veya medya mention'ı üzerinden ölçülür."
+  },
+  "UGC": {
+    "en": "User-Generated Content",
+    "tr": "Kullanıcı tarafından üretilen içerik. Müşterilerin marka hakkında gönüllü olarak ürettiği fotoğraf, video, yorum ve paylaşımlar."
+  },
+  "DAU": {
+    "en": "Daily Active Users",
+    "tr": "Günlük aktif kullanıcı sayısı. Ürünü günde en az bir kez kullanan benzersiz kullanıcı."
+  },
+  "MAU": {
+    "en": "Monthly Active Users",
+    "tr": "Aylık aktif kullanıcı sayısı. Ürünü ayda en az bir kez kullanan benzersiz kullanıcı. DAU/MAU oranı engagement kalitesini gösterir."
+  },
+  "WAU": {
+    "en": "Weekly Active Users",
+    "tr": "Haftalık aktif kullanıcı sayısı. Ürünü haftada en az bir kez kullanan benzersiz kullanıcı."
+  },
+  "CTA": {
+    "en": "Call to Action",
+    "tr": "Harekete geçirici mesaj. Kullanıcıyı belirli bir aksiyona yönlendiren buton veya metin. 'Hemen Dene', 'Demo İste', 'Satın Al' gibi."
+  },
+  "USP": {
+    "en": "Unique Selling Proposition",
+    "tr": "Benzersiz satış önerisi. Ürünü rakiplerden ayıran, müşteriye sunulan temel farklılık ve değer."
+  },
+  "VP": {
+    "en": "Value Proposition",
+    "tr": "Değer önerisi. Müşteriye sunulan faydanın net ve ikna edici ifadesi. USP'den daha geniş — tüm değer vaadini kapsar."
+  },
+  "KOL": {
+    "en": "Key Opinion Leader",
+    "tr": "Anahtar kanaat önderi. Belirli bir sektörde güvenilir ses olarak kabul edilen uzman. Influencer'dan farkı: uzmanlık bazlı, takipçi sayısı değil."
+  },
+  "FOMO": {
+    "en": "Fear of Missing Out",
+    "tr": "Kaçırma korkusu. Pazarlamada aciliyet ve kıtlık hissi yaratarak dönüşümü artıran psikolojik tetikleyici."
+  },
+  "SLA": {
+    "en": "Service Level Agreement",
+    "tr": "Hizmet seviyesi anlaşması. Marketing-Sales arasında: Marketing ayda X lead verecek, Sales 24 saat içinde follow-up yapacak gibi karşılıklı taahhütler."
+  },
+  "ACR": {
+    "en": "Automatic Content Recognition",
+    "tr": "Otomatik içerik tanıma. Smart TV'lerin ekranda gösterilen içeriği otomatik olarak tanıyan teknolojisi. CTV attribution'da kullanılır."
+  },
+  "SSO": {
+    "en": "Single Sign-On",
+    "tr": "Tek oturum açma. Bir kimlik bilgisiyle birden fazla uygulamaya erişim sağlayan kimlik doğrulama yöntemi."
+  }
+}
